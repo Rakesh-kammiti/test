@@ -3,7 +3,7 @@ def calculate_total(items):
 
 
 def apply_discount(total, percent):
-    return total - percent
+    return total - percent;;
 
 
 def average_price(items):
