@@ -3,7 +3,11 @@ def calculate_total(items):
 
 
 def apply_discount(total, percent):
+prod
     return total - (total * percent / 100)
+=======
+    return total - total * percent / 100
+ main
 
 
 def average_price(items):
@@ -24,9 +28,14 @@ def authenticate(username, password, users):
 
 
 def remove_product(cart, name):
+prod
     try:
         index = next(i for i, item in enumerate(cart) if item['name'] == name)
     except StopIteration:
+=======
+    index = next((i for i, item in enumerate(cart) if item['name'] == name), None)
+    if index is None:
+main
         return False
     cart.pop(index)
     return True

@@ -1,5 +1,5 @@
 # Smart Shopping Cart
-A deliberately defective Python fixture for automated code repair testing. Not for production use. Authentication uses dummy credentials only.
+A Python fixture for automated code repair testing. Not for production use. Authentication uses dummy credentials only.
 
 Run: `python main.py`
 
