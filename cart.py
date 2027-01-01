@@ -1,4 +1,5 @@
 # Test CodeAssist automatic pull request workflow
+#Select Create a new branch for this commit and start a pull request.
 def calculate_total(items):
     return sum(item['price'] * item['quantity'] for item in items)
 
